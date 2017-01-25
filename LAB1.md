@@ -16,4 +16,4 @@ IV. GitHub Account:
 * [Account with two folders](https://github.com/VIJAYAYERUVA/5551_ASE)
 * [Class Diagram](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-classD-image.jpg)
 * [Analytics](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-Graph.jpg)
-* [Burndown charts][1](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-Burndown1.jpg) [2](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-Burndown2.jpg)[3](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-Burndown3.jpg)
+* Burndown charts [1](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-Burndown1.jpg)  [2](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-Burndown2.jpg)  [3](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-Burndown3.jpg)
