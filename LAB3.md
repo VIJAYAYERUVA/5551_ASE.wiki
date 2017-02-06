@@ -8,5 +8,18 @@ Advanced Software Engineering Lab Assignmenet2 wiki
 ![2](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB3/2.jpg)
 ![2-1](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB3/2-1.jpg)
 
+### Log in with GOOGLE
+
+![3](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB3/3.jpg)
+![3-1](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB3/3-1.jpg)
+
+### Log in with Facebook
+
+![4](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB3/4.jpg)
+![4-1](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB3/4-1.jpg)
+![4-2](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB3/4-2.jpg)
+![4-3](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB3/4-3.jpg)
+![4-4](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB3/4-4.jpg)
+
 # 2. Client Side Mash Up
 # 3. Wireframes
