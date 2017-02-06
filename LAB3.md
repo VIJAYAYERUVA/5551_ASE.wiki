@@ -36,4 +36,4 @@ Advanced Software Engineering Lab Assignmenet2 wiki
 ### Home screen wireframe
 ![Home](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB3/Client%20Side%20Mash%20Up_WireFrame.jpg)
 
-LAB3 SC: [SC](https://github.com/VIJAYAYERUVA/5551_ASE/tree/master/Sourcecode/LAB3)
+LAB3 Source Code: [Source Code](https://github.com/VIJAYAYERUVA/5551_ASE/tree/master/Sourcecode/LAB3)
