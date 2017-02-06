@@ -29,3 +29,9 @@ Advanced Software Engineering Lab Assignmenet2 wiki
 ![5-3](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB3/5-3.jpg)
 
 # 3. Wireframes
+
+### Log In screen wireframe
+![Login](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB3/OAuth%20Login%20%26%20Registration_WireFrame.jpg)
+
+### Home screen wireframe
+![Home](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB3/Client%20Side%20Mash%20Up_WireFrame.jpg)
