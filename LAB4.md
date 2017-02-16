@@ -24,17 +24,25 @@ _**Clicked on Search button**_
 
 # 3. Registration page
 
-_**Click on "Sign Up" button**_
 ![6](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/6.JPG)
+_**Click on "Sign Up" button**_
 
 ![7](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/7.JPG)
-
 _**Enter the details**_
 
 ![8](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/8.JPG)
 _**Click on "Sign Up" button**_
 
 ![9](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/9.JPG)
+_**Return to Login screen**_
+
+![10](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/10.JPG)
+_**Login with new details**_
+
+![11](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/11.JPG)
+_**Application Interface displayed**_
+
+
 
 
 
