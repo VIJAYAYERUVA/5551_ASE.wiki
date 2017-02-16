@@ -1,4 +1,4 @@
-Advanced Software Engineering Lab Assignmenet2 wiki
+Advanced Software Engineering Lab Assignment3 wiki
 
 # 1. OAuth Login & Registration
 
