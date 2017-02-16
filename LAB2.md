@@ -1,4 +1,4 @@
-Advanced Software Engineering Lab Assignmenet2 wiki
+Advanced Software Engineering Lab Assignment2 wiki
 
 # **1. Wireframes:**
 
