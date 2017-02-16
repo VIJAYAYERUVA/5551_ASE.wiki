@@ -25,16 +25,16 @@ _**Clicked on Search button**_
 # 3. Registration page
 
 _**Click on "Sign Up" button**_
-[!6](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/6.JPG)
+![6](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/6.JPG)
 
-[!7](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/7.JPG)
+![7](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/7.JPG)
 
 _**Enter the details**_
 
-[!8](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/8.JPG)
+![8](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/8.JPG)
 _**Click on "Sign Up" button**_
 
-[!9](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/9.JPG)
+![9](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/9.JPG)
 
 
 
