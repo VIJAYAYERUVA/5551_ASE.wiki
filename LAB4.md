@@ -36,13 +36,15 @@ _**Enter the details**_
 
 _**Click on "Sign Up" button**_
 
-![9](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/9.JPG)
 
 _**Login screen displayed after successful registration**_
 
-![10](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/10.JPG)
+
+![9](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/9.JPG)
 
 _**Login with new details**_
+
+![10](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/10.JPG)
 
 ![11](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/11.JPG)
 
