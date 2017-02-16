@@ -1,5 +1,5 @@
 Advanced Software Engineering Lab Assignment4 wiki
-
+****
 # 1. Login page
 
 ### Login Screen
@@ -10,10 +10,16 @@ Advanced Software Engineering Lab Assignment4 wiki
 
 # 2. Application interaction page
 _**Clicked on Sign In button after entered username and password**_
+
 ![3](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/3.JPG)
 
 _**Enter the place to search**_
+
 ![4](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/4.JPG)
+
+_**Clicked on Search button**_
+
+![5](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB4/5.JPG)
 
 
 # 3. Registration page
