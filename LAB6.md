@@ -55,7 +55,7 @@ Source code: [Source Code](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/
 
 ![1](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB6/Capture2.JPG)
 
-![1](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB6/Capture3.JPG)
+![1](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB6/Capture3.jpg)
 
 
 ## Play the audio
