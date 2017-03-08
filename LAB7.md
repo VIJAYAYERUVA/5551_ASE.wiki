@@ -27,6 +27,3 @@
 ![1](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB7/Mob4.JPG)
 
 ![1](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB7/Mob5.JPG)
-
-![1](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB7/Mob6.JPG)
-
