@@ -18,13 +18,15 @@
 
 ![4](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB10/4.jpg)
 
-**• Provide options for update or delete user data**
+**• Provide options for adding new user data**
 
 ![5](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB10/5.jpg)
 
 ![6](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB10/6.jpg)
 
 ![7](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB10/7.jpg)
+
+**• Provide options for update or delete user data**
 
 ![8](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB10/8.jpg)
 
