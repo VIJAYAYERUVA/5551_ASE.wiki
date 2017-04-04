@@ -35,5 +35,3 @@
 ![10](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB10/10.jpg)
 
 ![11](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB10/11.jpg)
-
-### 3. Deploy your application on to Amazon instance and share the URL
